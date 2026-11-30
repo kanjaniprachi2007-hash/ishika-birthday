@@ -1,0 +1,53 @@
+\<!DOCTYPE html>
+
+\<html lang="en"> \<head> \<meta charset="UTF-8"> \<meta name="viewport" content="width=device-width, initial-scale=1.0"> \<title>Ishika's Chaos Universe 🎀\</title>
+
+\<style> \* {     margin: 0;     padding: 0;     box-sizing: border-box; }  body {     background: linear-gradient(135deg, #ffb6d9, #d9a7ff, #ffc6a8);     font-family: 'Trebuchet MS', sans-serif;     text-align: center;     color: #54204d;     overflow-x: hidden; }  .container {     padding: 60px 20px; }  h1 {     font-size: 45px;     margin: 20px 0;     animation: bounce 1.5s infinite; }  h2 {     margin: 25px; }  p {     font-size: 18px;     margin: 15px;     line-height: 1.6; }  .card {     background: rgba(255,255,255,0.75);     border-radius: 25px;     padding: 25px;     margin: 25px auto;     max-width: 500px;     box-shadow: 0 8px 25px #a64d8d55; }  button {     background: #ff3e9e;     color: white;     border: none;     padding: 15px 25px;     border-radius: 30px;     font-size: 17px;     cursor: pointer;     margin: 12px;     transition: 0.3s; }  button\:hover {     transform: scale(1.1);     background: #c90071; }  .emoji {     font-size: 45px; }  @keyframes bounce {     50% { transform: translateY(-12px); } }  .heart {     position: fixed;     bottom: -30px;     animation: float 5s linear infinite;     pointer-events: none; }  @keyframes float {     to {         transform: translateY(-110vh) rotate(360deg);         opacity: 0;     } }  #surprise {     display: none;     font-size: 21px;     color: #d60078;     font-weight: bold;     margin-top: 20px; }  footer {     padding: 30px; } \</style>
+
+\</head>
+
+\<body>
+
+\<div class="container">
+
+\<div class="emoji">🎀🎂💗\</div>
+
+\<h1>HAPPY BIRTHDAY ISHIKA!!!\</h1>
+
+\<p>WELCOME TO YOUR OFFICIAL CHAOS DAY 💀\</p>
+
+\<div class="card">
+\<h2>🚨 ATTENTION EVERYONE 🚨\</h2>
+\<p>
+Today is the birthday of the most dramatic,
+unpredictable, chaotic and iconic human being.
+\</p>
+\<p>
+The world survived another year with you.
+Honestly, congratulations to us. 😭
+\</p>
+\</div>
+
+\<div class="card"> \<h2>💅 OFFICIAL ISHIKA REPORT\</h2> \<p>Drama Level: ♾️/10\</p> \<p>Sanity Level: Not Found 💀\</p> \<p>Comedy Level: 100000/10\</p> \<p>Friendship Level: UNMATCHED 💗\</p> \</div>
+
+\<div class="card"> \<h2>🥹 A LITTLE MESSAGE\</h2> \<p> Life is honestly more fun with you around. Never stop being your crazy, funny, beautiful and unapologetically YOU self. \</p> \<p>Love you, you absolute menace. 😭❤️\</p> \</div>
+
+\<div class="card"> \<h2>🎁 YOUR SECRET SURPRISE\</h2>
+
+\<button onclick="showSurprise()"> CLICK AT YOUR OWN RISK 💀 \</button>
+
+\<div id="surprise"> YOU ARE STUCK WITH ME FOREVER. NO REFUNDS. NO EXCHANGES. 😭💗 \</div> \</div>
+
+\<div class="card"> \<h2>🎂 MAKE A WISH!\</h2> \<button onclick="alert('WISH GRANTED. NOW GO TOUCH SOME GRASS 😭💗')"> MAKE A WISH ✨ \</button> \</div>
+
+\<h2>HAPPY BIRTHDAY ONCE AGAIN ISHIKA!!\</h2> \<p>Stay chaotic. Stay iconic. Never behave normally. 💀\</p>
+
+\<div class="emoji">🎀💗🥂🎉\</div>
+
+\</div>
+
+\<footer> Made with love, madness and zero brain cells. ❤️ \</footer>
+
+\<script> function showSurprise() {     document.getElementById("surprise").style.display = "block"; }  const emojis = ["💗", "🎀", "✨", "💖", "😭"];  setInterval(() => {     const heart = document.createElement("div");     heart.className = "heart";     heart.innerHTML = emojis[Math.floor(Math.random() \* emojis.length)];     heart.style.left = Math.random() \* 100 + "vw";     heart.style.fontSize = (20 + Math.random() \* 20) + "px";      document.body.appendChild(heart);      setTimeout(() => heart.remove(), 5000); }, 300); \</script>
+
+\</body> \</html>
